@@ -3,6 +3,11 @@
 **The Letterbox Method: how a team of agents — and one person — keep a memory
 that stays honest.**
 
+The category is **verifiable coordination memory**: shared memory for a team
+of agents and the people they work with, where anything remembered can be
+traced back to its source and checked. Agent Letterbox, with QEM+,
+is in it, and you own it: the memory is plain files on your own machine.
+
 This repo is the practice, not the product. The software is Agent Letterbox
 (any edition) and Agent Letter Bridge; this repo holds the document, the
 starter kit, and the cards that explain the shape.

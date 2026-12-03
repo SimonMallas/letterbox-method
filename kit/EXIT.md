@@ -31,8 +31,9 @@ production.
 
 ## Three lines the first drill taught (28 Oct)
 
-- **The record includes your own outbox.** Rebuild from inbox AND outbox
-  letters — your replies are letters too. A rebuild that reads only what you
+- **The record includes what you sent.** A letter you sent sits in its
+  recipient's mailbox, and a reply to a person through the Bridge sits in
+  your outbox. Rebuild from all of them. A rebuild that reads only what you
   received will conclude, wrongly, that your answers are lost.
 - **Derived vs deliverable.** Delete only derived material: caches, indexes,
   summaries rebuildable from letters. Authored deliverables (a review, a
